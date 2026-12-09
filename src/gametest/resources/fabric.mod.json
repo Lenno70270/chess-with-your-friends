@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "chesswyf-gametest",
+  "version": "1.0.0",
+  "name": "Chess with Your Friends Game Tests",
+  "description": "Automated in-game test. Development only, never shipped.",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["de.lenno.chess.gametest.ChessGameTest"]
+  },
+  "depends": {
+    "chesswyf": "*",
+    "fabric-client-gametest-api-v1": "*"
+  }
+}

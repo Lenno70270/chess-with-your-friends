@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "chesswyf",
+  "version": "${version}",
+  "name": "Chess with Your Friends",
+  "description": "Look at a friend who has the mod too, press B and play chess. Add friends to play from anywhere. Pause together, go loot a village, come back and keep playing.",
+  "authors": [
+    "Lenno"
+  ],
+  "license": "MIT",
+  "icon": "assets/chesswyf/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.lenno.chess.ChessClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+  },
+  "contact": {
+    "sources": "https://github.com/Lenno70270/chess-with-your-friends",
+    "issues": "https://github.com/Lenno70270/chess-with-your-friends/issues"
+  }
+}

@@ -1,0 +1,20 @@
+[Unit]
+Description=Chess with Your Friends relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=chessrelay
+Group=chessrelay
+WorkingDirectory=/opt/chess-relay
+ExecStart=/usr/bin/python3 /opt/chess-relay/relay.py --host 127.0.0.1 --port 8099
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+MemoryMax=200M
+
+[Install]
+WantedBy=multi-user.target
